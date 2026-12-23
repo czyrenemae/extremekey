@@ -14,5 +14,12 @@
         "Allowoffline": true,
     "Notes": "mine"
   },
+  {
+    "device_id": "c4f90f291e94643d",
+    "key": "jovenal",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  }
   
 ]

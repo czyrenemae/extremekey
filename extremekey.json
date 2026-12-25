@@ -61,6 +61,48 @@
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"
+},
+  {
+  "device_id": "TRIAL_SLOT_07",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+{
+  "device_id": "TRIAL_SLOT_08",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+  "device_id": "TRIAL_SLOT_09",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+{
+  "device_id": "TRIAL_SLOT_10",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+  "device_id": "TRIAL_SLOT_11",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+{
+    "device_id": "TRIAL_SLOT_12",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
 }
 
   

@@ -2,13 +2,90 @@
   {
     "device_id": "20f5eb7f9de000f4",
     "key": "extreme",
-    "expirydate": "31-12-2024",
+    "expirydate": "31-12-2029",
         "Allowoffline": true,
     "Notes": "mine"
   },
   {
     "device_id": "c4f90f291e94643d",
     "key": "jovenal",
+    "expirydate": "31-12-2025",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  }
+  {
+    "device_id": "c4f90f291e94643d",
+    "key": "reserve",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+    {
+    "device_id": "c4f90f291e94643d",
+    "key": "reserve",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "c4f90f291e94643d",
+    "key": "reserve",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+    {
+    "device_id": "c4f90f291e94643d",
+    "key": "reserve",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "c4f90f291e94643d",
+    "key": "reserve",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "c4f90f291e94643d",
+    "key": "reserve",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "c4f90f291e94643d",
+    "key": "reserve",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+    {
+    "device_id": "c4f90f291e94643d",
+    "key": "reserve",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "c4f90f291e94643d",
+    "key": "reserve",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+    {
+    "device_id": "c4f90f291e94643d",
+    "key": "reserve",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "c4f90f291e94643d",
+    "key": "reserve",
     "expirydate": "31-12-2030",
         "Allowoffline": true,
     "Notes": "TRIAL"

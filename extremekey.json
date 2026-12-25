@@ -21,20 +21,6 @@
   "Notes": "TRIAL"
 },
   {
-  "device_id": "TRIAL_SLOT_01",
-  "key": "reserve",
-  "expirydate": "31-12-2030",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
-{
-  "device_id": "TRIAL_SLOT_02",
-  "key": "reserve",
-  "expirydate": "31-12-2030",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
-  {
   "device_id": "TRIAL_SLOT_03",
   "key": "reserve",
   "expirydate": "31-12-2030",

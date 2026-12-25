@@ -1,16 +1,8 @@
-[
-  {
-    "device_id": "ded28c906b8fa6b3",
-    "key": "lopez",
-    "expirydate": "31-12-2025",
-    "Allowoffline": true,
-    "Notes": "need to pay 100"
-  },
-  
+[  
   {
     "device_id": "20f5eb7f9de000f4",
     "key": "extreme",
-    "expirydate": "31-12-2030",
+    "expirydate": "31-12-2024",
         "Allowoffline": true,
     "Notes": "mine"
   },

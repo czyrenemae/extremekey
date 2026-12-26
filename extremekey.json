@@ -25,7 +25,7 @@
   "key": "abasolo",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
-  "Notes": "TRIAL"
+  "Notes": "PAID 200"
 },
 {
   "device_id": "9d0a277e67e23b49",
@@ -49,8 +49,8 @@
   "Notes": "PAID 100 Discounted"
 },
   {
-  "device_id": "TRIAL_SLOT_07",
-  "key": "reserve",
+  "device_id": "dd2537479e659646",
+  "key": "cosahhjay",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"

@@ -1,10 +1,12 @@
 {
   "enabled": true,
-  "id": "czxtrm_2026_12_26_02",
+  "id": "czxtrm_2026_12_26_03",
   "title": "Client Notice",
   "body": "Server maintenance or build updates will be posted here. Saved offline keys remain active.",
   "button_text": "Telegram",
   "url": "https://t.me/Bosspatcher",
+  "button_text_2": "Messenger",
+  "url_2": "https://m.me/bosspatcher",
   "cancelable": true,
   "repeat_every_launch": false
 }

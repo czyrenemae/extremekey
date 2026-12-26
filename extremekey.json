@@ -18,7 +18,7 @@
   "key": "brianreyes",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
-  "Notes": "TRIAL"
+  "Notes": "PAID 200"
 },
   {
   "device_id": "6d80625e75da54ad",
@@ -30,7 +30,7 @@
 {
   "device_id": "9d0a277e67e23b49",
   "key": "labboi",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
@@ -51,7 +51,7 @@
   {
   "device_id": "dd2537479e659646",
   "key": "cosahhjay",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },

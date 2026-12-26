@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "id": "czxtrm_2026_12_26_11",
+  "id": "czxtrm_2026_12_26_12",
   "title": "Client Notice",
-  "body": "Message 1\nMessage 2\nMessage 3",
+  "body": "Message 1\nMessage 2\n\n\nMessage 3",
   "button_text": "Telegram",
   "url": "https://t.me/Bosspatcher",
   "button_text_2": "Messenger",

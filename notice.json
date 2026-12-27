@@ -4,11 +4,11 @@
   "title": "Client Notice",
   "body": "test 1\ntest 2\ntest 3",
   "button_text": "Telegram",
-  "url": "https://t.me/Bosspatcher",
+  "url": "https://t.me/Sid0221",
   "button_text_2": "Messenger",
-  "url_2": "https://m.me/castillodenver7",
-  "facebook_url": "https://m.me/castillodenver7",
-  "telegram_url": "https://t.me/bosspatcher",
+  "url_2": "https://m.me/janerose.tejero.1",
+  "facebook_url": "https://m.me/janerose.tejero.1",
+  "telegram_url": "https://t.me/Sid0221",
   "cancelable": true,
   "repeat_every_launch": false
 }

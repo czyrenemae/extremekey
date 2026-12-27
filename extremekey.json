@@ -1,8 +1,8 @@
 [
   {
     "device_id": "20f5eb7f9de000f4",
-    "key": "extrm",
-    "expirydate": "31-12-2022",
+    "key": "ext",
+    "expirydate": "31-12-2029",
         "Allowoffline": true,
     "Notes": "mine"
   },

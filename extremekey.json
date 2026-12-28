@@ -7,6 +7,13 @@
     "Notes": "mine"
   },
   {
+  "device_id": "77f4fba71e98275f",
+  "key": "pro",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "mine"
+},
+  {
   "device_id": "c4f90f291e94643d",
   "key": "jojie",
   "expirydate": "31-12-2030",

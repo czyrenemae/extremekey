@@ -70,8 +70,8 @@
   "Notes": "TRIAL"
 },
 {
-  "device_id": "TRIAL_SLOT_10",
-  "key": "reserve",
+  "device_id": "6c7d9cace1a86758",
+  "key": "solanoy",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"

@@ -154,15 +154,15 @@
   "Notes": "TRIAL"
 },
   {
-    "device_id": "TRIAL_SLOT_10",
-  "key": "reserve",
+    "device_id": "3642996f63b9a12b",
+  "key": "egbertmula",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
-    "device_id": "TRIAL_SLOT_11",
-  "key": "reserve",
+    "device_id": "8328b02e043c2fc2",
+  "key": "bernie",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"

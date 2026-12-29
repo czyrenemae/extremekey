@@ -315,8 +315,8 @@
   "Notes": "TRIAL"
 },
   {
-    "device_id": "TRIAL_SLOT_m",
-  "key": "reserve",
+    "device_id": "5dd99db91e98ee1b",
+  "key": "kent",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"

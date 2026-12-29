@@ -287,8 +287,8 @@
   "Notes": "TRIAL"
 },
   {
-    "device_id": "TRIAL_SLOT_i",
-  "key": "reserve",
+    "device_id": "80b68430fc33f25f",
+  "key": "cervantes",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"

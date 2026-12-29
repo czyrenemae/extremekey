@@ -175,13 +175,6 @@
   "Notes": "TRIAL"
 },
   {
-    "device_id": "cfa33329b6f4cb63",
-  "key": "labong",
-  "expirydate": "31-12-2030",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
-  {
     "device_id": "c3cb1b8a06404670",
   "key": "hibaya",
   "expirydate": "31-12-2030",

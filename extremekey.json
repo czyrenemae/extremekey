@@ -217,12 +217,32 @@
   "Notes": "TRIAL"
 },
   {
-    "device_id": "TRIAL_SLOT_19",
+    "device_id": "0803b3e9ff2b3c10",
+  "key": "reyman",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_20",
   "key": "reserve",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"
-}
+  },
+  {
+    "device_id": "TRIAL_SLOT_21",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
 
-  
-]
+{
+   "device_id": "TRIAL_SLOT_22",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+}  ,
+  ]

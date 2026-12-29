@@ -182,22 +182,22 @@
   "Notes": "TRIAL"
 },
   {
-    "device_id": "TRIAL_SLOT_14",
-  "key": "reserve",
+    "device_id": "c3cb1b8a06404670",
+  "key": "hibaya",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
-    "device_id": "TRIAL_SLOT_15",
-  "key": "reserve",
+    "device_id": "3ad1c024832e7650",
+  "key": "romnick",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
     {
-    "device_id": "TRIAL_SLOT_16",
-  "key": "reserve",
+    "device_id": "21b915e8f572c112",
+  "key": "gaguis",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"

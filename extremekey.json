@@ -231,15 +231,15 @@
   "Notes": "TRIAL"
   },
   {
-    "device_id": "TRIAL_SLOT_a",
-  "key": "reserve",
+    "device_id": "c53f60aaf94c5e80",
+  "key": "serraon",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"
   },
 {
-   "device_id": "TRIAL_SLOT_b",
-  "key": "reserve",
+   "device_id": "fbddf2221d76762f",
+  "key": "maxxwell",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"

@@ -1,6 +1,6 @@
 {
 "enabled": true,
-"id": "czxtrm_2027_12_30_08",
+"id": "czxtrm_2027_12_30_09",
 "title": "🔔 ​📢 Client Notice 📢 🔔",
 "body": "Message from Admin & Dev (@Bosspatcher):\nMerry X-Mass & HAPPY NEW YEAR mga Ka-DJ's ‼️🥳🥳\n\n✅️ Thanks for choosing POWERBEAT!\n\n💥✨AVAIL NA ng ONETIME-PAYMENT ng POWERBRAT at mag-SEND PAYMENT para tuloy-tuloy ang paggamit at maiwasan ang pagka-LOCKED ng App.. ✨️💥\n\n​📌 POWERBEAT PRO version - 200 pesos\n​📌 POWERBEAT EXTREME version - 300 pesos\n\n- - - Paki-DELETE at Un-install nyo na ang OLD version ng Powerbeat dahil hindi na magagamit iyon. SALAMAT .!\nClick FACEBOOK o TELEGRAM  para sa code. - - -",
 "button_text": "Telegram",
@@ -10,5 +10,5 @@
 "facebook_url": "https://m.me/powerbeat.dev",
 "telegram_url": "https://t.me/bosspatcher",
 "cancelable": false,
-"repeat_every_launch": true
+"repeat_every_launch": false
 }

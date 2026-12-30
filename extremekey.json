@@ -357,8 +357,8 @@
   "Notes": "TRIAL"
   },
 {
-   "device_id": "TRIAL_SLOT_t",
-  "key": "reserve",
+   "device_id": "36e45fd230782f97",
+  "key": "technicus",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"

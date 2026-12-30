@@ -49,6 +49,13 @@
   "Notes": "PAID 100 Discounted"
 },
   {
+    "device_id": "add380e5e4b57161",
+  "key": "macasohol",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "PAID 300"
+},
+  {
   "device_id": "9d0a277e67e23b49",
   "key": "labboi",
   "expirydate": "31-12-2024",
@@ -93,35 +100,28 @@
 {
     "device_id": "282905cbcfa68628",
   "key": "managase",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
     "device_id": "877c5b7ec3da92a8",
   "key": "cipriano",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
     "device_id": "86d527ea75333b92",
   "key": "batchar",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
-    "device_id": "add380e5e4b57161",
-  "key": "macasohol",
-  "expirydate": "31-12-2030",
-  "Allowoffline": true,
-  "Notes": "PAID 300"
-},
-  {
     "device_id": "a66e9d6c9f07fdd8",
   "key": "ramirez",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },

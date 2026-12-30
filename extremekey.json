@@ -385,8 +385,8 @@
   "Notes": "TRIAL"
   },
 {
-   "device_id": "TRIAL_SLOT_x",
-  "key": "reserve",
+   "device_id": "7b58d75a54426e4b",
+  "key": "manual",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"

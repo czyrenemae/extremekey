@@ -56,6 +56,13 @@
   "Notes": "PAID 300"
 },
   {
+   "device_id": "5dd99db91e98ee1b",
+  "key": "roderos",
+  "expirydate": "31-12-2029",
+  "Allowoffline": true,
+  "Notes": "PAID 200"
+},
+  {
   "device_id": "9d0a277e67e23b49",
   "key": "labboi",
   "expirydate": "31-12-2024",
@@ -272,13 +279,6 @@
   "Allowoffline": true,
   "Notes": "TRIAL"
   },
-{
-   "device_id": "5dd99db91e98ee1b",
-  "key": "roderos",
-  "expirydate": "31-12-2024",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
   {
     "device_id": "80b68430fc33f25f",
   "key": "cervantes",

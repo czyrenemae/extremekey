@@ -408,49 +408,49 @@
 {
    "device_id": "5c8713b01f879f2e",
   "key": "alpabravo",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
     "device_id": "4f813067bd8df806",
   "key": "irinco",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
   },
 {
    "device_id": "TRIAL_SLOT_3",
   "key": "reserve",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2029",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
     "device_id": "TRIAL_SLOT_4",
   "key": "reserve",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2029",
   "Allowoffline": true,
   "Notes": "TRIAL"
   },
 {
    "device_id": "TRIAL_SLOT_5",
   "key": "reserve",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2029",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
     "device_id": "TRIAL_SLOT_6",
   "key": "reserve",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2029",
   "Allowoffline": true,
   "Notes": "TRIAL"
   },
 {
    "device_id": "TRIAL_SLOT_7",
   "key": "reserve",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2029",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },

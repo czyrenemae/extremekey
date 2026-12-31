@@ -77,6 +77,13 @@
   "Notes": "PAID 200"
 },
   {
+   "device_id": "238965c08153b3ec",
+  "key": "beejee",
+  "expirydate": "31-12-2029",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
   "device_id": "9d0a277e67e23b49",
   "key": "labboi",
   "expirydate": "31-12-2024",
@@ -419,13 +426,6 @@
   "Allowoffline": true,
   "Notes": "TRIAL"
   },
-{
-   "device_id": "TRIAL_SLOT_3",
-  "key": "reserve",
-  "expirydate": "31-12-2029",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
   {
     "device_id": "TRIAL_SLOT_4",
   "key": "reserve",

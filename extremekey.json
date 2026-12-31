@@ -63,6 +63,20 @@
   "Notes": "PAID 200"
 },
   {
+    "device_id": "616c6e372c31504c",
+    "key": "visca",
+    "expirydate": "31-12-2030",
+    "Allowoffline": true,
+    "Notes": "PAID 300"
+  },
+  {
+   "device_id": "36e45fd230782f97",
+  "key": "technicus",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
   "device_id": "9d0a277e67e23b49",
   "key": "labboi",
   "expirydate": "31-12-2024",
@@ -324,77 +338,70 @@
   {
     "device_id": "a44b38307ac19bf9",
   "key": "guanzon",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
   },
 {
    "device_id": "9ae5768cfca162cd",
   "key": "shinchan",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
     "device_id": "cd2c044f0cbe1a19",
   "key": "marins",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
   },
 {
    "device_id": "c081e159172c0572",
   "key": "markjez",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
     "device_id": "10088b9d69c25c7c",
   "key": "rhyan",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
   },
-{
-   "device_id": "36e45fd230782f97",
-  "key": "technicus",
-  "expirydate": "31-12-2030",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
   {
     "device_id": "464667d96da1dfc9",
   "key": "kiefer",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
   },
 {
    "device_id": "c492f2344077afc9",
   "key": "vivero",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
     "device_id": "7b830023dc9b0690",
   "key": "criztop",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
   },
 {
    "device_id": "7b58d75a54426e4b",
   "key": "manual",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
     "device_id": "a7dfd7379e534017",
   "key": "joeydg",
-  "expirydate": "31-12-2030",
+  "expirydate": "31-12-2024",
   "Allowoffline": true,
   "Notes": "TRIAL"
   },

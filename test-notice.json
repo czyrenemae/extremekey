@@ -11,5 +11,5 @@
   "telegram_url": "https://t.me/bosspatcher",
   "cancelable": false,
   "repeat_every_launch": false,
-  "require_activation": false
+  "require_activation": true
 }

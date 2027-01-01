@@ -84,6 +84,13 @@
   "Notes": "PAID 300"
 },
   {
+    "device_id": "3ad1c024832e7650",
+    "key": "romnick",
+    "expirydate": "31-12-2029",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
   "device_id": "9d0a277e67e23b49",
   "key": "labboi",
   "expirydate": "31-12-2024",

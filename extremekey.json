@@ -434,11 +434,11 @@
   "Notes": "TRIAL"
   },
   {
-    "device_id": "TRIAL_SLOT_4",
-  "key": "reserve",
+    "device_id": "0bb4692106688a9f",
+  "key": "cayas",
   "expirydate": "31-12-2029",
   "Allowoffline": true,
-  "Notes": "TRIAL"
+  "Notes": "PAID 300"
   },
 {
    "device_id": "TRIAL_SLOT_5",
